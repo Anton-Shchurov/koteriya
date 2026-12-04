@@ -1,0 +1,1 @@
+var e=(e,t)=>e===`light`?Math.ceil(t/2):t;export{e as t};
