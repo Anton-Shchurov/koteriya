@@ -1,0 +1,10 @@
+html{--die-win:url("/koteriya/dice/ankh.svg");--die-crit:url("/koteriya/dice/ankh-crit.svg");--die-messy:url("/koteriya/dice/ankh-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='brujah']{--die-win:url("/koteriya/dice/brujah.svg");--die-crit:url("/koteriya/dice/brujah-crit.svg");--die-messy:url("/koteriya/dice/brujah-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='ventrue']{--die-win:url("/koteriya/dice/ventrue.svg");--die-crit:url("/koteriya/dice/ventrue-crit.svg");--die-messy:url("/koteriya/dice/ventrue-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='gangrel']{--die-win:url("/koteriya/dice/gangrel.svg");--die-crit:url("/koteriya/dice/gangrel-crit.svg");--die-messy:url("/koteriya/dice/gangrel-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='malkavian']{--die-win:url("/koteriya/dice/malkavian.svg");--die-crit:url("/koteriya/dice/malkavian-crit.svg");--die-messy:url("/koteriya/dice/malkavian-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='nosferatu']{--die-win:url("/koteriya/dice/nosferatu.svg");--die-crit:url("/koteriya/dice/nosferatu-crit.svg");--die-messy:url("/koteriya/dice/nosferatu-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='toreador']{--die-win:url("/koteriya/dice/toreador.svg");--die-crit:url("/koteriya/dice/toreador-crit.svg");--die-messy:url("/koteriya/dice/toreador-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='tremere']{--die-win:url("/koteriya/dice/tremere.svg");--die-crit:url("/koteriya/dice/tremere-crit.svg");--die-messy:url("/koteriya/dice/tremere-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='caitiff']{--die-win:url("/koteriya/dice/caitiff.svg");--die-crit:url("/koteriya/dice/caitiff-crit.svg");--die-messy:url("/koteriya/dice/caitiff-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
+html[data-dice='thin-blood']{--die-win:url("/koteriya/dice/thin-blood.svg");--die-crit:url("/koteriya/dice/thin-blood-crit.svg");--die-messy:url("/koteriya/dice/thin-blood-messy.svg");--die-beast:url("/koteriya/dice/skull.svg")}
