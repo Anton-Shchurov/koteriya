@@ -1,0 +1,1 @@
+var e=(e,t)=>Object.entries(t).every(([t,n])=>!n||(e[t]??``).split(` `).includes(n));export{e as t};
